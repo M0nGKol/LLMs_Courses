@@ -1,0 +1,10 @@
+# Ignore all files ending with .log
+*.log
+
+# Ignore a specific directory and its contents
+/data/
+# Ignore a specific file
+config.local.json
+
+# Exception: ignore all .log files except important.log
+!important.log
